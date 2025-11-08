@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ライフゲーム</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>ライフゲーム</h1>
+    <canvas id="gameCanvas" width="600" height="600"></canvas>
+    <div class="controls">
+      <div class="intervalArea">
+        <button id="random">🎲 ランダム初期化</button>
+        <button id="start">▶ 再生</button>
+        <button id="stop">■ 停止</button>
+        <label>
+          ステップ:
+          <input type="number" id="stepInput" value="0" min="0" />
+        </label>
+      </div>
+      <div class="sizeArea">
+        <label>
+          再生間隔（秒）:
+          <input type="number" id="interval" value="0.1" min="0.1" step="0.1" />
+        </label>
+        <label>
+          1辺:
+          <input type="number" id="side" value="30" min="10" max="100" />
+        </label>
+        <button id="resize">🧩 サイズ変更</button>
+      </div>
+
+      <div>
+        <span id="aliveStatus"></span>
+      </div>
+    </div>
+    <script src="./main.js"></script>
+  </body>
+</html>

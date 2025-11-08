@@ -1,0 +1,19 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+}
+body canvas {
+  border: 1px solid #ccc;
+  margin: 1em 0;
+}
+body .controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+body .controls .status {
+  margin-top: 1em;
+  font-weight: bold;
+}/*# sourceMappingURL=style.css.map */
